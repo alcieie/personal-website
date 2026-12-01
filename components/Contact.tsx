@@ -42,12 +42,8 @@ export default function Contact() {
   };
 
   return (
-    <motion.footer
+    <footer
       id="contact"
-      initial={{ opacity: 0, y: 40, scale: 0.97 }}
-      whileInView={{ opacity: 1, y: 0, scale: 1 }}
-      viewport={{ once: true }}
-      transition={{ type: "spring", stiffness: 70, damping: 16 }}
       className="mb-10 overflow-hidden rounded-[36px] bg-paper-2 px-6 py-10 text-center"
     >
       <h2 className="font-display text-3xl font-semibold tracking-tight text-ink md:text-4xl">Let&apos;s get in touch!</h2>
@@ -97,6 +93,6 @@ export default function Contact() {
           </motion.a>
         ))}
       </div>
-    </motion.footer>
+    </footer>
   );
 }

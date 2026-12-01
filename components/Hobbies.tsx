@@ -82,10 +82,7 @@ function Item({
           setOpen((cur) => (cur === h.id ? null : h.id));
         }
       }}
-      initial={{ opacity: 0, scale: 0.5 }}
-      whileInView={{ opacity: 1, scale: 1 }}
-      viewport={{ once: true }}
-      transition={{ type: "spring", stiffness: 160, damping: 14, delay: index * 0.12 }}
+      transition={{ type: "spring", stiffness: 160, damping: 14 }}
       style={{ "--x": `${h.x}%`, "--y": `${h.y}%`, "--size": `${h.size}px`, zIndex: open ? 30 : 1 } as CSSProperties}
       className="draggable relative flex touch-pan-y flex-col items-center select-none md:absolute md:top-[var(--y)] md:left-[var(--x)]"
       role="button"

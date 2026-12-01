@@ -46,15 +46,7 @@ export default function Projects() {
             return (
               <motion.div
                 key={p.title}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{
-                  type: "spring",
-                  stiffness: 90,
-                  damping: 16,
-                  delay: (i % 2) * 0.1,
-                }}
+                transition={{ type: "spring", stiffness: 90, damping: 16 }}
                 whileHover="hover"
                 whileTap={{ scale: 0.98 }}
                 // an odd one out at the end stretches across both columns

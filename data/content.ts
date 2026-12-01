@@ -9,7 +9,7 @@ export const site = {
   title: "Alice Lu — electrical engineering",
   description: "Alice Lu — electrical engineering student @ University of Waterloo",
   // the little pills above your name — keep them short
-  status: "2A · Looking for Summer 2027 Co-op",
+  status: "Looking for Summer 2027 Co-op",
   chip: "Electrical Eng · UWaterloo",
   // ✏️ drop your photo in /public (e.g. /public/me.jpg) and set this to "/me.jpg"
   avatar: "/hero.jpg" as string | null,

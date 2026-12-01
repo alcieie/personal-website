@@ -16,10 +16,7 @@ export default function Experience() {
         {experience.map((job, i) => (
           <motion.article
             key={job.role + job.where}
-            initial={{ opacity: 0, x: -24 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ type: "spring", stiffness: 90, damping: 16, delay: i * 0.08 }}
+            transition={{ type: "spring", stiffness: 90, damping: 16 }}
             whileHover={{ y: -4, scale: 1.01 }}
             className="relative rounded-[28px] border border-line bg-card p-6 shadow-soft transition-shadow hover:shadow-lift md:p-7"
           >
