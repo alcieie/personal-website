@@ -64,6 +64,7 @@ export const projects = [
     tags: ["HTML", "k-means", "open source"],
     tone: "plum",
     href: "https://github.com/alcieie/ColourCard",
+    video: "/projects/colour-card-demo.mp4",
   },
   {
     title: "Listening Analytics",
